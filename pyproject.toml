@@ -1,7 +1,8 @@
 [project]
 name = "omv-mcp"
-version = "0.2.1"
-description = "MCP server for managing an OpenMediaVault NAS. Runs ON the NAS; consumed over stdio-over-SSH."
+version = "0.2.2"
+description = "MCP server for inspecting and managing OpenMediaVault storage, Docker containers and Portainer stacks over SSH."
+readme = "README.md"
 license = { file = "LICENSE" }
 authors = [{ name = "Naveen Busiraju" }]
 requires-python = ">=3.12"
@@ -11,6 +12,11 @@ dependencies = [
     "python-dotenv>=1.0",
     "paramiko>=3.4",
 ]
+
+[project.urls]
+Source = "https://github.com/vnaveenb/openmediavault-mcp-ssh"
+Issues = "https://github.com/vnaveenb/openmediavault-mcp-ssh/issues"
+Documentation = "https://github.com/vnaveenb/openmediavault-mcp-ssh#readme"
 
 [project.scripts]
 omv-mcp = "omv_mcp.__main__:main"

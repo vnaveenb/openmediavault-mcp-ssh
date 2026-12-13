@@ -5,4 +5,4 @@ Runs on the NAS itself, so every tool is a *local* subprocess call to
 over stdio, typically tunnelled with ``ssh root@<nas> -- python -m omv_mcp``.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.2.2"
